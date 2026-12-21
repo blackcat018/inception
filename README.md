@@ -122,7 +122,7 @@ inception/
 
 ## 👤 Author
 
-* **GitHub:** [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-* **42 Intra:** `your_intra_login`
+* **GitHub:** [@blackcat018](https://github.com/blackcat018)
+* **42 Intra:** `moel-idr`
 
 *Made with 🐳 at 42.*
